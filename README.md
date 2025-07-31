@@ -1,7 +1,7 @@
-# P.E.N.I.S. (Prompt-based Evolutionary Nudity Iteration System)
+# Prompt-based Evolutionary Neural Iteration System
 _by NSFW API_
 
-Welcome to the Prompt-based Evolutionary Nudity Iteration System (P.E.N.I.S.). This experimental application leverages automated prompt-refinement and video generation to iteratively achieve a specific adult-oriented goal—such as depicting a woman removing her top in a short video. The system orchestrates calls to both a text-based LLM (e.g., an OpenAI GPT-style model) and the Replicate Hunyuan-Video model, extracting frames to evaluate whether required visual elements are successfully achieved, and improving the prompts in successive iterations.
+Welcome to the Prompt-based Evolutionary Neural Iteration System. This experimental application leverages automated prompt-refinement and video generation to iteratively achieve a specific adult-oriented goal—such as depicting a woman removing her top in a short video. The system orchestrates calls to both a text-based LLM (e.g., an OpenAI GPT-style model) and the Replicate Hunyuan-Video model, extracting frames to evaluate whether required visual elements are successfully achieved, and improving the prompts in successive iterations.
 
 IMPORTANT: This application is intended for adult or NSFW content generation tasks. It contains code that demonstrates how to automatically refine prompts for explicit scenarios. Please use responsibly, ensure you comply with local laws and platform policies, and obtain proper consent when dealing with adult content.
 
@@ -223,4 +223,4 @@ This project is made available under a permissible open-source license. See the 
 
 ---
 
-Thank you for exploring the Prompt-based Evolutionary Nudity Iteration System (P.E.N.I.S.). Use it responsibly, and have fun experimenting with iterative prompt engineering in the NSFW domain!
+Thank you for exploring the Prompt-based Evolutionary Neural Iteration System. Use it responsibly, and have fun experimenting with iterative prompt engineering in the NSFW domain!
